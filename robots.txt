@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rohan-hc.github.io/sitemap.xml
